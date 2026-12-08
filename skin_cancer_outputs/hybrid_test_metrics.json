@@ -1,0 +1,16 @@
+{
+  "cnn_weight": 0.35,
+  "metadata_svm_weight": 0.65,
+  "threshold": 0.54,
+  "accuracy": 0.8670886075949367,
+  "precision": 0.953125,
+  "recall_sensitivity": 0.7721518987341772,
+  "specificity": 0.9620253164556962,
+  "f1_score": 0.8531468531468531,
+  "roc_auc": 0.9554558564332638,
+  "test_images": 158,
+  "true_negative": 76,
+  "false_positive": 3,
+  "false_negative": 18,
+  "true_positive": 61
+}

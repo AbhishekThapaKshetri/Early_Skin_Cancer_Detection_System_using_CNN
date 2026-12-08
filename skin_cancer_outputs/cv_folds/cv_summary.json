@@ -1,0 +1,21 @@
+{
+  "threshold": 0.43,
+  "oof_images": 628,
+  "oof_roc_auc": 0.9273094243174166,
+  "oof_accuracy": 0.8550955414012739,
+  "oof_balanced_accuracy": 0.855095541401274,
+  "oof_sensitivity": 0.821656050955414,
+  "oof_specificity": 0.8885350318471338,
+  "test_images": 158,
+  "test_roc_auc": 0.934305399775677,
+  "test_accuracy": 0.8544303797468354,
+  "test_accuracy_0_50": 0.8481012658227848,
+  "test_precision": 0.8888888888888888,
+  "test_sensitivity": 0.810126582278481,
+  "test_specificity": 0.8987341772151899,
+  "test_f1": 0.847682119205298,
+  "tn": 71,
+  "fp": 8,
+  "fn": 15,
+  "tp": 64
+}

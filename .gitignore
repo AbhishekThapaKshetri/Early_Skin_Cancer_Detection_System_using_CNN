@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+referance/
+demo_test_data/**/*.jpg
+demo_test_data/**/*.png
+demo_test_data/**/*.gif
+internet_test_images/**/*.jpg
+internet_test_images/**/*.png

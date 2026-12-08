@@ -1,0 +1,162 @@
+[
+  {
+    "file": "commons_bcc_clinical.jpg",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Basal_cell_carcinoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "expected": "Malignant",
+    "description": "Basal cell carcinoma (clinical)",
+    "bytes": 55221
+  },
+  {
+    "file": "commons_scc_clinical.jpg",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Squamous_cell_carcinoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "expected": "Malignant",
+    "description": "Squamous cell carcinoma (clinical)",
+    "bytes": 351148
+  },
+  {
+    "file": "deep_malignant_ISIC_0000026.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000026.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000026 (dermoscopic, Melanoma Invasive)",
+    "bytes": 75273
+  },
+  {
+    "file": "deep_malignant_ISIC_0000030.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000030.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000030 (dermoscopic, Melanoma Invasive)",
+    "bytes": 100483
+  },
+  {
+    "file": "deep_malignant_ISIC_0000031.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000031.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000031 (dermoscopic, Melanoma Invasive)",
+    "bytes": 112446
+  },
+  {
+    "file": "deep_malignant_ISIC_0000035.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000035.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000035 (dermoscopic, Melanoma Invasive)",
+    "bytes": 97796
+  },
+  {
+    "file": "deep_malignant_ISIC_0001120.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001120.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0001120 (dermoscopic, Basal cell carcinoma)",
+    "bytes": 242935
+  },
+  {
+    "file": "deep_malignant_ISIC_0001149.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001149.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0001149 (dermoscopic, Basal cell carcinoma)",
+    "bytes": 231162
+  },
+  {
+    "file": "deep_malignant_ISIC_0001159.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001159.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0001159 (dermoscopic, Basal cell carcinoma)",
+    "bytes": 262462
+  },
+  {
+    "file": "deep_malignant_ISIC_0010515.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0010515.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0010515 (dermoscopic, Basal cell carcinoma)",
+    "bytes": 50684
+  },
+  {
+    "file": "deep_benign_ISIC_0000006.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000006.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000006 (dermoscopic, Nevus)",
+    "bytes": 62960
+  },
+  {
+    "file": "deep_benign_ISIC_0000007.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000007.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000007 (dermoscopic, Nevus)",
+    "bytes": 58391
+  },
+  {
+    "file": "deep_benign_ISIC_0000008.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000008.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000008 (dermoscopic, Nevus)",
+    "bytes": 47049
+  },
+  {
+    "file": "deep_benign_ISIC_0000009.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000009.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000009 (dermoscopic, Nevus)",
+    "bytes": 53011
+  },
+  {
+    "file": "deep_benign_ISIC_0000010.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000010.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000010 (dermoscopic, Nevus)",
+    "bytes": 46752
+  },
+  {
+    "file": "deep_benign_ISIC_0001104.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001104.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0001104 (dermoscopic, Seborrheic keratosis)",
+    "bytes": 424781
+  },
+  {
+    "file": "deep_benign_ISIC_0001113.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001113.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0001113 (dermoscopic, Seborrheic keratosis)",
+    "bytes": 365412
+  },
+  {
+    "file": "deep_benign_ISIC_0001123.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001123.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0001123 (dermoscopic, Seborrheic keratosis)",
+    "bytes": 300193
+  },
+  {
+    "file": "deep_benign_ISIC_0001114.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001114.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0001114 (dermoscopic, Dermatofibroma)",
+    "bytes": 240300
+  },
+  {
+    "file": "deep_benign_ISIC_0001130.jpg",
+    "source": "ISIC Archive v2",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0001130.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0001130 (dermoscopic, Dermatofibroma)",
+    "bytes": 435699
+  }
+]

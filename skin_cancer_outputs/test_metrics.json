@@ -1,0 +1,16 @@
+{
+  "model": "5-fold patient-disjoint ResNet50 ensemble (ISIC 2024)",
+  "preprocessing": "Shades-of-Gray (p=6) + BICUBIC + 4x flip TTA",
+  "threshold": 0.43,
+  "accuracy": 0.8544303797468354,
+  "precision": 0.8888888888888888,
+  "recall_sensitivity": 0.810126582278481,
+  "specificity": 0.8987341772151899,
+  "f1_score": 0.847682119205298,
+  "roc_auc": 0.9338247075789137,
+  "test_images": 158,
+  "true_negative": 71,
+  "false_positive": 8,
+  "false_negative": 15,
+  "true_positive": 64
+}

@@ -1,0 +1,12 @@
+{
+  "threshold": 0.43,
+  "selection_split": "validation",
+  "selection_method": "5-fold patient-disjoint OOF balanced accuracy with sensitivity >= 0.75 (Shades-of-Gray + BICUBIC + 4x TTA)",
+  "minimum_sensitivity": 0.75,
+  "validation_accuracy": 0.8550955414012739,
+  "validation_balanced_accuracy": 0.855095541401274,
+  "validation_sensitivity": 0.821656050955414,
+  "validation_specificity": 0.8885350318471338,
+  "validation_roc_auc": 0.9273094243174166,
+  "validation_images": 628
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "file": "commons_dermatoscopy_seborrheic_keratosis.jpg",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dermatoscopy_SebK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "expected": "Benign",
+    "description": "Seborrheic keratosis (dermoscopy)",
+    "bytes": 152960
+  },
+  {
+    "file": "commons_dermatoscopy_melanoma_insitu.jpg",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Superficial_spreading_melanoma_in_situ_on_dermoscopy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "expected": "Malignant",
+    "description": "Superficial spreading melanoma in situ (dermoscopy)",
+    "bytes": 103570
+  },
+  {
+    "file": "commons_dermatoscopy_nevus_reticular.jpg",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Dermatoscopy_Nevus_Reticular.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "expected": "Benign",
+    "description": "Melanocytic nevus reticular (dermoscopy)",
+    "bytes": 166326
+  },
+  {
+    "file": "commons_clinical_melanoma.jpg",
+    "source": "Wikimedia Commons",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Melanoma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "expected": "Malignant",
+    "description": "Melanoma (clinical photo)",
+    "bytes": 1024192
+  },
+  {
+    "file": "isic_ext_malignant_ISIC_0000002.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000002.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000002 (dermoscopic, Melanoma, NOS)",
+    "bytes": 62351
+  },
+  {
+    "file": "isic_ext_malignant_ISIC_0000004.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000004.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000004 (dermoscopic, Melanoma, NOS)",
+    "bytes": 53851
+  },
+  {
+    "file": "isic_ext_malignant_ISIC_0000013.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000013.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000013 (dermoscopic, Melanoma Invasive)",
+    "bytes": 38863
+  },
+  {
+    "file": "isic_ext_malignant_ISIC_0000022.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000022.jpg",
+    "expected": "Malignant",
+    "description": "ISIC_0000022 (dermoscopic, Melanoma in situ)",
+    "bytes": 104724
+  },
+  {
+    "file": "isic_ext_benign_ISIC_0000000.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000000.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000000 (dermoscopic, Nevus)",
+    "bytes": 54143
+  },
+  {
+    "file": "isic_ext_benign_ISIC_0000001.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000001.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000001 (dermoscopic, Nevus)",
+    "bytes": 42794
+  },
+  {
+    "file": "isic_ext_benign_ISIC_0000003.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000003.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000003 (dermoscopic, Nevus)",
+    "bytes": 49934
+  },
+  {
+    "file": "isic_ext_benign_ISIC_0000005.jpg",
+    "source": "ISIC Archive v2 (external to ISIC 2024)",
+    "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0000005.jpg",
+    "expected": "Benign",
+    "description": "ISIC_0000005 (dermoscopic, Nevus)",
+    "bytes": 66901
+  }
+]

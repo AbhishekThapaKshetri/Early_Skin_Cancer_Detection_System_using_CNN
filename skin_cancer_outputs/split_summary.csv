@@ -1,0 +1,4 @@
+split,images,patients
+train,471,263
+validation,157,90
+test,158,92
